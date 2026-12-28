@@ -1,0 +1,6 @@
+venv/
+__pyache__/
+.mypy_cache/
+db.sqlite3
+media/
+*.pyc
